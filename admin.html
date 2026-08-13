@@ -1,0 +1,9 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إدارة Zahra</title><link rel="stylesheet" href="/style.css"></head><body class="adminPage">
+<div id="login" class="admin"><h1>🔐 إدارة موقع Zahra</h1><input id="password" type="password" placeholder="كلمة المرور"><button class="btn" onclick="login()">دخول</button><p id="loginMsg"></p></div>
+<div id="panel" class="admin" hidden><h1>♥ لوحة التحكم</h1>
+<label>الاسم<input id="name"></label><label>العنوان<input id="subtitle"></label><label>رسالة الحب<textarea id="message" rows="8"></textarea></label><label>تاريخ البداية<input id="startDate" type="date"></label><label>لون الموقع<input id="color" type="color"></label>
+<label>الفيديو<input id="video" type="file" accept="video/*"><button onclick="uploadField('video','videoUrl')">رفع الفيديو</button></label><input id="videoUrl" placeholder="رابط الفيديو الحالي">
+<label>الأغنية<input id="audio" type="file" accept="audio/*"><button onclick="uploadField('audio','audioUrl')">رفع الأغنية</button></label><input id="audioUrl" placeholder="رابط الأغنية الحالي">
+<label>صور الذكريات<input id="images" type="file" accept="image/*" multiple><button onclick="uploadImages()">رفع الصور</button></label><div id="imageList"></div>
+<div class="actions"><button class="btn" onclick="save()">💾 حفظ التغييرات</button><button class="btn secondary" onclick="logout()">خروج</button><a class="btn secondary" href="/">فتح الموقع</a></div><p id="status"></p>
+</div><script src="/admin.js"></script></body></html>
